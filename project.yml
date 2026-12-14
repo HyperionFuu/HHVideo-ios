@@ -1,0 +1,47 @@
+name: HHVideo
+options:
+  bundleIdPrefix: com.fuu
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    ENABLE_BITCODE: NO
+    SWIFT_STRICT_CONCURRENCY: minimal
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+
+targets:
+  HHVideo:
+    type: application
+    platform: iOS
+    sources:
+      - path: HHVideo
+        excludes:
+          - "Info.plist"
+    settings:
+      base:
+        PRODUCT_NAME: HHVideo
+        PRODUCT_BUNDLE_IDENTIFIER: com.fuu.hhvideo
+        INFOPLIST_FILE: HHVideo/Info.plist
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+        SUPPORTS_MACCATALYST: NO
+        GENERATE_INFOPLIST_FILE: NO
+
+schemes:
+  HHVideo:
+    build:
+      targets:
+        HHVideo: all
+    run:
+      config: Debug
+    archive:
+      config: Release

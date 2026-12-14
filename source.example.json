@@ -1,0 +1,34 @@
+{
+  "name": "我的源",
+  "baseURL": "https://api.example.com",
+  "headers": {
+    "X-Requested-With": "XMLHttpRequest"
+  },
+  "playbackMethod": "GET",
+  "endpoints": {
+    "categories": "/v1/categories",
+    "list": "/v1/videos?page={page}&size={size}",
+    "categoryList": "/v1/videos?category={category}&page={page}&size={size}",
+    "search": "/v1/search?q={query}&page={page}&size={size}",
+    "detail": "/v1/videos/{id}",
+    "playback": "/v1/videos/{id}/episodes/{episode}/play"
+  },
+  "map": {
+    "listPath": "data",
+    "id": "id",
+    "title": "title",
+    "cover": "cover",
+    "desc": "summary",
+    "episodeCount": "episodeCount",
+    "tags": "tags",
+    "score": "score",
+    "episodesPath": "episodes",
+    "episodeId": "id",
+    "episodeIndex": "index",
+    "episodeTitle": "title",
+    "playbackURLPath": "url",
+    "categoryListPath": "data",
+    "categoryId": "id",
+    "categoryName": "name"
+  }
+}
