@@ -126,7 +126,8 @@ struct DetailView: View {
     }
 
     private var playButtonTitle: String {
-        if let saved = lastPosition(), saved > 5 {
+        let saved = lastPosition()
+        if saved > 5 {
             return "从第 \(savedEpisode()) 集 \(timeText(saved)) 继续"
         }
         return "播放第 1 集"
